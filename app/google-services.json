@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "659401087243",
+    "project_id": "ocean-cruise-2f7b1",
+    "storage_bucket": "ocean-cruise-2f7b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659401087243:android:07712aa44ead52c1da2a0e",
+        "android_client_info": {
+          "package_name": "com.info.oceancruise"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "659401087243-qvqtff24khgidnm295l73b9khcaq5eec.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.info.oceancruise",
+            "certificate_hash": "524d0bd540a23b56c76a5cea36fe76690bd5cc95"
+          }
+        },
+        {
+          "client_id": "659401087243-5ntj31hjvnla1pkdleest380t5df1u5l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnFS7R02cA4RGxe8-UzQO6sGgDqhfVthY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "659401087243-5ntj31hjvnla1pkdleest380t5df1u5l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
